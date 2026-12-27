@@ -1,0 +1,8 @@
+{
+  "name": "Modern Cleaning Service Flyer Maker",
+  "description": "Customize headlines, services, contact info & themes for printable US Letter and A4 cleaning service flyers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
